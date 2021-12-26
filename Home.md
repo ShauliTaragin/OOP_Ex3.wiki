@@ -7,6 +7,6 @@ We also created a Graphical User Interface to visualize any given directed weigh
 
 As opposed to Task 2 this task is written in python
 
-[The classes we used in the task](https://github.com/ShauliTaragin/OOP_Ex3/wiki/Classes)
+[_The classes we used in the task_](https://github.com/ShauliTaragin/OOP_Ex3/wiki/Classes)
 
-[Comparing python and java running times](https://github.com/ShauliTaragin/OOP_Ex3/wiki/Comparing-running-times)
+[_Comparing python and java running times_](https://github.com/ShauliTaragin/OOP_Ex3/wiki/Comparing-running-times)
