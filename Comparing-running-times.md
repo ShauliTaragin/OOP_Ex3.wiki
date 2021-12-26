@@ -1,4 +1,3 @@
-Welcome to the OOP_Ex3 wiki!
 
 
 # _Python and Java time comparison_
